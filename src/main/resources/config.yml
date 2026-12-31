@@ -1,0 +1,29 @@
+arena:
+  world: ""          # set with /darkknight setarena
+  x: 0.0
+  y: 0.0
+  z: 0.0
+  radius: 48.0
+  empty-timeout-seconds: 30
+boss:
+  phase1: { name: "Dark Knight", health: 500.0, size: 3.0 }
+  phase2: { name: "Dragon Knight", health: 1500.0, size: 4.0 }
+dragon:
+  name: "Dark Dragon"
+  health: 750.0      # 1.5x Warden
+  hitbox-width: 8.0
+  hitbox-height: 6.0
+  offset: 10.0       # blocks from arena centre
+  healing:
+    enabled: true
+    amount: 10.0
+    interval-ticks: 20
+titles:
+  transformation: "THE DRAGON KNIGHT HAS AWAKENED"
+  victory: "THE DARK KNIGHT HAS FALLEN"
+resource-pack:
+  enabled: true
+  required: true
+  url: "YOUR_RESOURCE_PACK_URL"
+  sha1: "YOUR_SHA1_HASH"
+  kick-message: "You must accept and load the DarkKnight resource pack to play here."
