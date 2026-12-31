@@ -1,0 +1,17 @@
+name: DarkKnight
+version: 0.1.0
+main: me.darkknight.DarkKnightPlugin
+api-version: '1.21.11'
+commands:
+  darkknight:
+    usage: /darkknight <reload|stop|status|setarena|forcephase2>
+permissions:
+  darkknight.admin:
+    default: op
+    children:
+      darkknight.summon: true
+      darkknight.reload: true
+  darkknight.summon:
+    default: op
+  darkknight.reload:
+    default: op
